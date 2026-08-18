@@ -1,5 +1,9 @@
+
+
 # LearningIsing
 Learning Ising Model
+
+Main training script: `ML_Ising/Ising/conv.py`
 
 Credits:
 
